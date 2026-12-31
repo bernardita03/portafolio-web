@@ -7,3 +7,6 @@
 /* Credencial sin enlace de verificación proporcionado */
 .bm-credentials .bm-credential-static{background:#f4f0f9;border:1px solid #ded6ea;border-radius:8px;padding:12px 15px;color:#423557;line-height:1.4;min-width:0}
 @media(max-width:600px){.bm-credentials .bm-credential-static{width:100%}}
+iframe#nl-badge-frame {
+  display: none !important;
+}
