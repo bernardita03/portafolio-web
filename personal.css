@@ -64,6 +64,188 @@ html.dark .bm-credentials a small span {
 }
 
 html.dark .bm-credentials a:hover {
+
+
+/* ========================================
+   CORRECCIÓN GLOBAL DEL MODO OSCURO
+   ======================================== */
+
+html.dark {
+    --dark-bg: #101820;
+    --dark-card: #1e2935;
+    --dark-hover: #293849;
+    --dark-text: #f1f5f9;
+    --dark-muted: #b8c5d4;
+    --dark-accent: #c9b8f2;
+    --dark-border: #43515c;
+}
+
+/* Presentación y subtítulo profesional */
+html.dark .profile-role {
+    background: #242333 !important;
+    color: var(--dark-accent) !important;
+}
+
+/* Certificaciones */
+html.dark .bm-credentials a,
+html.dark .bm-credentials .bm-credential-static {
+    background: var(--dark-card) !important;
+    color: var(--dark-text) !important;
+    border-color: var(--dark-border) !important;
+}
+
+html.dark .bm-credentials small {
+    color: var(--dark-muted) !important;
+}
+
+/* Botones principales y secundarios */
+html.dark main .button-light,
+html.dark main .button-primary {
+    background: #d9cdf7 !important;
+    color: #211b30 !important;
+    border: 1px solid #b7a6df !important;
+}
+
+html.dark main .button-light:hover,
+html.dark main .button-primary:hover {
+    background: #eee6ff !important;
+    color: #211b30 !important;
+}
+
+/* Accesos rápidos a proyectos */
+html.dark .bm-project-index nav a {
+    background: var(--dark-card) !important;
+    color: var(--dark-text) !important;
+    border-color: var(--dark-border) !important;
+}
+
+html.dark .bm-project-index nav a:hover {
+    background: var(--dark-hover) !important;
+    color: var(--dark-accent) !important;
+}
+
+/* Subtítulos y etiquetas */
+html.dark main .project-info .system-subtitle,
+html.dark main .bm-subtitle,
+html.dark main .project-label,
+html.dark main .credential-context,
+html.dark main .profile-skill-list span {
+    color: var(--dark-accent) !important;
+}
+
+/* Tarjetas de experiencia y formación */
+html.dark main .career-grid article,
+html.dark main .career-training article,
+html.dark main .profile-snapshot article {
+    background: var(--dark-card) !important;
+    color: var(--dark-text) !important;
+    border-color: var(--dark-border) !important;
+}
+
+/* Etiquetas de tecnologías */
+html.dark main .career-tags span,
+html.dark main .case-tags span {
+    background: #282638 !important;
+    color: var(--dark-accent) !important;
+    border-color: #51466b !important;
+}
+
+/* Bloques de aportes profesionales */
+html.dark main .project-contribution {
+    background: rgba(255,255,255,0.06) !important;
+    color: var(--dark-text) !important;
+    border-left-color: #a99acb !important;
+}
+
+/* Marcos de proyectos interactivos */
+html.dark main .live-project-preview {
+    background: var(--dark-bg) !important;
+    color: var(--dark-text) !important;
+    border-color: var(--dark-border) !important;
+}
+
+html.dark main .preview-toolbar,
+html.dark main .preview-view-options,
+html.dark main .device-options,
+html.dark main .preview-help {
+    background: var(--dark-card) !important;
+    color: var(--dark-muted) !important;
+    border-color: var(--dark-border) !important;
+}
+
+/* Controles de vista y dispositivos */
+html.dark main .preview-view-options button,
+html.dark main .device-options button {
+    background: #263340 !important;
+    color: var(--dark-text) !important;
+    border: 1px solid #43515c !important;
+}
+
+/* Control seleccionado */
+html.dark main .preview-view-options button[aria-pressed="true"],
+html.dark main .device-options button[aria-pressed="true"] {
+    background: #d9cdf7 !important;
+    color: #211b30 !important;
+    border-color: #b7a6df !important;
+}
+
+/* Controles al pasar el cursor */
+html.dark main .preview-view-options button:not(:disabled):hover,
+html.dark main .device-options button:not(:disabled):hover {
+    background: #c9b8f2 !important;
+    color: #211b30 !important;
+}
+
+/* Controles deshabilitados */
+html.dark main .preview-view-options button:disabled,
+html.dark main .device-options button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Alternativa de captura */
+html.dark main .preview-placeholder {
+    background: var(--dark-card) !important;
+    color: var(--dark-text) !important;
+}
+
+/* Proyectos personales de práctica */
+html.dark main .web-selection-card {
+    background: var(--dark-card) !important;
+    color: var(--dark-text) !important;
+    border-color: var(--dark-border) !important;
+}
+
+/* Identidad visual de cada proyecto */
+html.dark main #cotizaflow {
+    background: #163d35 !important;
+}
+
+html.dark main #fenix {
+    background: #482030 !important;
+}
+
+html.dark main #cotizaflow .project-label {
+    color: #b4e5d6 !important;
+}
+
+html.dark main #fenix .project-label {
+    color: #f5d5e2 !important;
+}
+
+/* Sección de contacto */
+html.dark main .profile-next {
+    background: #39315b !important;
+    color: var(--dark-text) !important;
+}
+
+/* Accesibilidad mediante teclado */
+html.dark a:focus-visible,
+html.dark button:focus-visible {
+    outline: 2px solid #c9b8f2;
+    outline-offset: 4px;
+}
+
     background: #293849 !important;
     border-color: #a99acb !important;
 }
