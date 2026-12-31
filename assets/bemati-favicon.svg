@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">bemati</title>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#fffdf8" stroke="#17171f" stroke-width="2"/>
+  <text x="15" y="48" fill="#17171f" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="-2">b</text>
+  <circle cx="49" cy="15" r="5" fill="#f06f55"/>
+</svg>

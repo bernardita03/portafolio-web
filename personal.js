@@ -1,0 +1,1 @@
+const root=document.documentElement;try{root.classList.toggle('dark',localStorage.getItem('bm-theme')==='dark')}catch(e){};document.getElementById('theme')?.addEventListener('click',()=>{root.classList.toggle('dark');try{localStorage.setItem('bm-theme',root.classList.contains('dark')?'dark':'light')}catch(e){}});
