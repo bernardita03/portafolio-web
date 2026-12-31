@@ -34,3 +34,36 @@ html.dark #fenix{background:#482030!important}html.dark #cotizaflow{background:#
 html.dark .web-selection-card:is(.independent-0,.independent-1,.independent-2){background:#1c2630!important;color:#e8eef2!important}html.dark .device-options{background:#252d38!important}html.dark .device-options button{color:#343044!important}
 
 .personal-mark{display:inline-flex!important;align-items:center;justify-content:center;padding:0!important;background:transparent!important;border-radius:10px;overflow:hidden;width:48px;height:48px;flex:0 0 48px}.personal-mark img{display:block;width:100%;height:100%;object-fit:contain;border-radius:10px}@media(max-width:600px){.personal-mark{width:40px;height:40px;flex-basis:40px}}
+
+
+/* Corrección de contraste en modo oscuro */
+
+html.dark .profile-role {
+    background: #242333 !important;
+    color: #d9cdf7 !important;
+    border-color: #51466b !important;
+}
+
+html.dark .profile-role span {
+    color: #d9cdf7 !important;
+}
+
+html.dark .bm-credentials a {
+    background: #1e2935 !important;
+    color: #f1f5f9 !important;
+    border: 1px solid #43515c !important;
+}
+
+html.dark .bm-credentials a strong {
+    color: #f1f5f9 !important;
+}
+
+html.dark .bm-credentials a small,
+html.dark .bm-credentials a small span {
+    color: #b8c5d4 !important;
+}
+
+html.dark .bm-credentials a:hover {
+    background: #293849 !important;
+    border-color: #a99acb !important;
+}
